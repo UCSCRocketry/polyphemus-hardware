@@ -6137,7 +6137,7 @@
 	)
 	(text_box "NOTE: double check resistance"
 		(exclude_from_sim no)
-		(at 244.602 139.954 0)
+		(at 257.556 142.494 0)
 		(size 24.892 6.35)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -6172,6 +6172,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5e600d09-e20f-4435-9340-c80989916421")
+	)
+	(junction
+		(at 187.96 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "824bc3e2-e406-48f5-8375-56726c038598")
+	)
+	(junction
+		(at 187.96 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cf1765ed-62c9-4a89-a324-ac6c754826d7")
 	)
 	(junction
 		(at 135.89 26.67)
@@ -6293,7 +6305,7 @@
 	)
 	(wire
 		(pts
-			(xy 231.14 148.59) (xy 234.95 148.59)
+			(xy 264.16 157.48) (xy 267.97 157.48)
 		)
 		(stroke
 			(width 0)
@@ -6443,7 +6455,7 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 148.59) (xy 223.52 148.59)
+			(xy 251.46 157.48) (xy 256.54 157.48)
 		)
 		(stroke
 			(width 0)
@@ -6533,6 +6545,16 @@
 	)
 	(wire
 		(pts
+			(xy 173.99 92.71) (xy 187.96 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "866f15b4-2c48-42f8-adbf-05f5e5f30c84")
+	)
+	(wire
+		(pts
 			(xy 25.4 158.75) (xy 29.21 158.75)
 		)
 		(stroke
@@ -6550,6 +6572,16 @@
 			(type default)
 		)
 		(uuid "8fe8f7c4-b468-4b7a-b048-2080c56439f1")
+	)
+	(wire
+		(pts
+			(xy 179.07 44.45) (xy 179.07 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91228a58-424f-4677-9476-f024e6be006b")
 	)
 	(wire
 		(pts
@@ -6600,6 +6632,16 @@
 			(type default)
 		)
 		(uuid "a0020b99-882c-4715-8ac7-ee331709fb4a")
+	)
+	(wire
+		(pts
+			(xy 187.96 92.71) (xy 187.96 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1d3a612-99a5-46e7-8dc0-18f2098a0f71")
 	)
 	(wire
 		(pts
@@ -6660,6 +6702,16 @@
 			(type default)
 		)
 		(uuid "af68d07c-1c1a-4131-9987-e0b0e9766c87")
+	)
+	(wire
+		(pts
+			(xy 187.96 50.8) (xy 190.5 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b20ac019-40d2-48c1-ac91-e12b64c4ebe1")
 	)
 	(wire
 		(pts
@@ -6773,7 +6825,7 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 148.59) (xy 246.38 148.59)
+			(xy 275.59 157.48) (xy 279.4 157.48)
 		)
 		(stroke
 			(width 0)
@@ -6800,6 +6852,16 @@
 			(type default)
 		)
 		(uuid "dea2fcc4-4800-4d15-930b-1d015b9be88c")
+	)
+	(wire
+		(pts
+			(xy 179.07 50.8) (xy 187.96 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e549fd06-5668-4842-8e5e-268ed99d48a2")
 	)
 	(wire
 		(pts
@@ -6841,16 +6903,6 @@
 		)
 		(uuid "f8d769d7-8952-4743-b418-9d3d9234b633")
 	)
-	(wire
-		(pts
-			(xy 187.96 50.8) (xy 190.5 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "feb6efaf-548f-42bf-b1f7-0247796964bb")
-	)
 	(label "ADC1_INP16"
 		(at 62.23 58.42 0)
 		(effects
@@ -6883,6 +6935,17 @@
 		)
 		(uuid "0560a63d-ebee-429c-a384-5e0aa1191ce1")
 	)
+	(label "ENCODER_CS0"
+		(at 119.38 176.53 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 194 0 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "06b51851-04e7-4eba-8d2b-fc886a1c5ba2")
+	)
 	(label "ENCODER_SCK"
 		(at 127 74.93 180)
 		(effects
@@ -6893,6 +6956,17 @@
 			(justify right bottom)
 		)
 		(uuid "0905d5f9-ba93-445e-b99b-e454fb7c5e55")
+	)
+	(label "BARO_SDI"
+		(at 264.16 72.39 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 194 194 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "0974ac55-0a40-48fc-a1aa-84f4cc106ffa")
 	)
 	(label "DRV_nSLEEP"
 		(at 190.5 124.46 180)
@@ -6948,6 +7022,17 @@
 		)
 		(uuid "1b448f26-1be7-4a58-ab2c-11dd86357df9")
 	)
+	(label "M3_nFAULT"
+		(at 156.21 193.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 0 0 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "1b4b4f21-294a-4d5f-b5d1-72ab6b998d20")
+	)
 	(label "M2_PWM3"
 		(at 26.67 100.33 180)
 		(effects
@@ -6959,6 +7044,17 @@
 		)
 		(uuid "1d9dd846-4f0d-4ae3-8f2d-8c3ceb909169")
 	)
+	(label "M3_PWM2"
+		(at 156.21 182.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 0 0 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "1f0f4173-4730-45d5-a65c-024f9192c5b7")
+	)
 	(label "M3_nFAULT"
 		(at 190.5 109.22 180)
 		(effects
@@ -6969,6 +7065,17 @@
 			(justify right bottom)
 		)
 		(uuid "23c1ffd0-5cde-402d-9ff6-8bea2f6d350c")
+	)
+	(label "ENCODER_SCK"
+		(at 119.38 181.61 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 194 0 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "266b492d-8b5a-4c67-aa56-af466f9883e9")
 	)
 	(label "ENCODER_SDO"
 		(at 162.56 78.74 180)
@@ -7078,6 +7185,17 @@
 		)
 		(uuid "385d2409-9639-436f-b6c7-1c2f2f81081c")
 	)
+	(label "ENCODER_CS2"
+		(at 119.38 166.37 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 194 0 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "3a2930f8-d94c-403b-9f54-ed0679dcda2c")
+	)
 	(label "M1_nFAULT"
 		(at 26.67 63.5 180)
 		(effects
@@ -7098,6 +7216,17 @@
 			(justify left bottom)
 		)
 		(uuid "3b9caafa-b96a-4f16-9f18-7899f7a20b09")
+	)
+	(label "M3_PWM3"
+		(at 156.21 187.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 0 0 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "3c877877-2741-4b77-8504-29ee122e8a1b")
 	)
 	(label "~{ENCODER_CS}"
 		(at 106.68 48.26 0)
@@ -7130,6 +7259,17 @@
 		)
 		(uuid "3eb1b1e7-a230-416c-8452-942b7cc4b85f")
 	)
+	(label "BARO_SDO"
+		(at 264.16 77.47 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 194 194 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "3ef93a9c-be7b-4ad3-84b6-ad79563235dd")
+	)
 	(label "DRV_nSLEEP"
 		(at 25.4 118.11 180)
 		(effects
@@ -7139,6 +7279,17 @@
 			(justify right bottom)
 		)
 		(uuid "438b3edc-5af5-477c-9c9a-88f604e04685")
+	)
+	(label "M1_PWM1"
+		(at 264.16 16.51 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 194 0 0 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "46a86517-259f-46bd-87a0-85eabf8df037")
 	)
 	(label "BARO_SDO"
 		(at 161.29 113.03 0)
@@ -7151,6 +7302,17 @@
 		)
 		(uuid "483ce5c9-3786-4fba-98e1-751f7e05dd67")
 	)
+	(label "ENCODER_CS1"
+		(at 119.38 171.45 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 194 0 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "4939d2c6-92f5-4cf2-966f-c9da96a24a9d")
+	)
 	(label "M3_PWM3"
 		(at 25.4 158.75 180)
 		(effects
@@ -7161,6 +7323,17 @@
 			(justify right bottom)
 		)
 		(uuid "496d9b9b-1d57-4428-a65c-19b3a137a84e")
+	)
+	(label "M1_PWM3"
+		(at 264.16 26.67 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 194 0 0 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "4ac82991-f019-437c-b35e-e3dac9b09139")
 	)
 	(label "M1_PWM2"
 		(at 190.5 106.68 180)
@@ -7205,6 +7378,17 @@
 		)
 		(uuid "500ee4bc-3aa8-4954-b182-c9e63d2d6153")
 	)
+	(label "M2_nFAULT"
+		(at 264.16 57.15 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "514559b9-d7a3-4ee8-83ee-b01a52808f53")
+	)
 	(label "ENCODER_SDI"
 		(at 162.56 81.28 180)
 		(effects
@@ -7227,6 +7411,17 @@
 		)
 		(uuid "571da64d-1419-4638-9565-f68c4f5d9256")
 	)
+	(label "IMU_SCK"
+		(at 265.43 97.79 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 194 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "5ca95107-acef-4226-8df5-c04e6f89cb2b")
+	)
 	(label "BARO_SDO"
 		(at 224.79 63.5 180)
 		(effects
@@ -7237,6 +7432,17 @@
 			(justify right bottom)
 		)
 		(uuid "5da331ab-163b-49c9-8ffc-c392788b9d80")
+	)
+	(label "ENCODER_SDI"
+		(at 119.38 193.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 194 0 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "5ee3bf83-56e1-4a2e-92f6-2b6bb8108d58")
 	)
 	(label "ENCODER_SDI"
 		(at 88.9 81.28 180)
@@ -7260,6 +7466,17 @@
 		)
 		(uuid "656fa499-a396-4953-83f1-aa6120eaef32")
 	)
+	(label "M1_nFAULT"
+		(at 264.16 31.75 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 194 0 0 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "6c68fb17-a079-4d21-b937-9f45b1cbae3b")
+	)
 	(label "ADC1_INP9"
 		(at 63.5 173.99 0)
 		(effects
@@ -7269,6 +7486,17 @@
 			(justify left bottom)
 		)
 		(uuid "6f7f1d3d-3d8d-441c-8c13-7c7b05021c05")
+	)
+	(label "ENCODER_SDO"
+		(at 119.38 186.69 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 194 0 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "749fdc21-7235-476a-a656-8e6b9e981957")
 	)
 	(label "ADC2_INP4"
 		(at 63.5 120.65 0)
@@ -7335,6 +7563,39 @@
 		)
 		(uuid "89e13bde-dcda-4e74-a961-956b40bd1b5d")
 	)
+	(label "M2_PWM1"
+		(at 264.16 41.91 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "8a341bce-b700-4d9e-84ed-ee58e2a61026")
+	)
+	(label "BARO_CS"
+		(at 264.16 82.55 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 194 194 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "8e84abbb-882a-43eb-aed3-04912db1b324")
+	)
+	(label "M2_PWM3"
+		(at 264.16 52.07 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "8f791124-bb3a-4f40-b22a-6b0da7562047")
+	)
 	(label "IMU_CS"
 		(at 190.5 119.38 180)
 		(effects
@@ -7355,6 +7616,17 @@
 			(justify left bottom)
 		)
 		(uuid "905fefc7-1814-4cb0-b8fe-a14de957a099")
+	)
+	(label "IMU_SDI"
+		(at 265.43 92.71 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 194 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "935c8e07-a3a1-4739-b98f-9586c102251c")
 	)
 	(label "M3_PWM2"
 		(at 25.4 153.67 180)
@@ -7398,6 +7670,39 @@
 			(justify left bottom)
 		)
 		(uuid "99aee15b-41d1-47a2-86ed-6dbe929107e3")
+	)
+	(label "IMU_SDO"
+		(at 265.43 107.95 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 194 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "a0f15a23-c6a4-487a-bee2-ce515d5a5905")
+	)
+	(label "IMU_INT1"
+		(at 265.43 113.03 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 194 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "a3ba66cb-1a70-4001-8692-54c2445af63d")
+	)
+	(label "IMU_CS"
+		(at 265.43 102.87 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 194 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "a3f680b7-fd19-43a1-ac70-b8eff85fda95")
 	)
 	(label "ENCODER_SCK"
 		(at 106.68 45.72 0)
@@ -7528,6 +7833,17 @@
 		)
 		(uuid "c208a2ed-ed16-40e4-9c8e-db528beee60e")
 	)
+	(label "M2_PWM2"
+		(at 264.16 46.99 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "c638ee15-52b5-4bff-9960-929e6b3029e6")
+	)
 	(label "IMU_SDI"
 		(at 203.2 93.98 0)
 		(effects
@@ -7604,6 +7920,17 @@
 		)
 		(uuid "ccd89c09-7bf7-4dd9-aabe-8e95f5dbd135")
 	)
+	(label "M1_PWM2"
+		(at 264.16 21.59 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 194 0 0 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "d138b137-f9ed-4ba5-8e99-a829c7229070")
+	)
 	(label "M1_PWM1"
 		(at 26.67 33.02 180)
 		(effects
@@ -7614,6 +7941,28 @@
 			(justify right bottom)
 		)
 		(uuid "de68a5da-6507-4c9c-821f-8d67d1571e39")
+	)
+	(label "M3_PWM1"
+		(at 156.21 177.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 132 0 0 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "e22d3149-d43a-479e-a747-f235feae2930")
+	)
+	(label "BARO_SCK"
+		(at 264.16 67.31 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 194 194 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "e5d05961-bbb9-40bb-b5cf-8bc7424938a0")
 	)
 	(label "M2_PWM3"
 		(at 203.2 66.04 0)
@@ -8100,6 +8449,164 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 119.38 193.04 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "074e2ce7-ce44-4b45-9f58-62eb8b3284da")
+		(property "Reference" "TP27"
+			(at 124.46 191.7699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "ENCODER_SDI_TP27"
+			(at 124.46 194.3099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "footprints:Keystone 5018"
+			(at 119.38 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 119.38 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c627b6bc-1b8b-412f-bfe5-7a3fe7379be9")
+		)
+		(instances
+			(project "Adrian"
+				(path "/daa49b3e-f487-4542-a311-6c82fc40865d"
+					(reference "TP27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 156.21 193.04 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "08141466-57e0-4d41-9242-656e1a389a16")
+		(property "Reference" "TP23"
+			(at 161.29 191.7699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M3_nFAULT_T23"
+			(at 161.29 194.3099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "footprints:Keystone 5018"
+			(at 156.21 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 156.21 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 156.21 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "be1f539a-2680-404b-9926-7bb32d5910be")
+		)
+		(instances
+			(project "Adrian"
+				(path "/daa49b3e-f487-4542-a311-6c82fc40865d"
+					(reference "TP23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 162.56 86.36 0)
 		(unit 1)
@@ -8540,7 +9047,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 246.38 148.59 0)
+		(at 279.4 157.48 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8551,7 +9058,7 @@
 		(fields_autoplaced yes)
 		(uuid "14c2b2a2-2a89-42e9-b151-9de647da5986")
 		(property "Reference" "#PWR027"
-			(at 246.38 154.94 0)
+			(at 279.4 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8562,7 +9069,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 246.38 153.67 0)
+			(at 279.4 162.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8572,7 +9079,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 246.38 148.59 0)
+			(at 279.4 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8583,7 +9090,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 246.38 148.59 0)
+			(at 279.4 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8594,7 +9101,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 246.38 148.59 0)
+			(at 279.4 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8639,7 +9146,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 184.658 51.054 0)
+			(at 186.436 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8937,6 +9444,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 119.38 166.37 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1ba1222e-33ca-484c-aa6c-352ec8b03756")
+		(property "Reference" "TP29"
+			(at 124.46 165.0999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "ENCODER_CS2_TP29"
+			(at 124.46 167.6399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "footprints:Keystone 5018"
+			(at 119.38 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 119.38 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3425f154-4177-4164-9112-eca92ef415e5")
+		)
+		(instances
+			(project "Adrian"
+				(path "/daa49b3e-f487-4542-a311-6c82fc40865d"
+					(reference "TP29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "MS560702BA03-50:MS560702BA03-50")
 		(at 138.43 113.03 0)
 		(unit 1)
@@ -9131,6 +9717,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 265.43 113.03 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "327bb706-7628-4546-a39c-67df6c5c65ae")
+		(property "Reference" "TP11"
+			(at 270.51 111.7599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "IMU_INT1_TP11"
+			(at 270.51 114.2999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "footprints:Keystone 5018"
+			(at 265.43 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 265.43 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 265.43 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "785c011b-b066-406d-b9e6-eabce9e64e3f")
+		)
+		(instances
+			(project "Adrian"
+				(path "/daa49b3e-f487-4542-a311-6c82fc40865d"
+					(reference "TP11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 187.96 93.98 0)
 		(unit 1)
@@ -9153,7 +9818,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 184.658 94.234 0)
+			(at 183.896 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9396,6 +10061,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 156.21 187.96 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "39961196-cac1-4f2e-a1a7-1d2e898ffd98")
+		(property "Reference" "TP22"
+			(at 161.29 186.6899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M3_PWM3_TP22"
+			(at 161.29 189.2299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "footprints:Keystone 5018"
+			(at 156.21 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 156.21 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 156.21 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e014d5a7-fde9-4f1e-978d-fe7cbab6a848")
+		)
+		(instances
+			(project "Adrian"
+				(path "/daa49b3e-f487-4542-a311-6c82fc40865d"
+					(reference "TP22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 135.89 22.86 0)
 		(unit 1)
@@ -9468,6 +10212,85 @@
 			(project "Adrian"
 				(path "/daa49b3e-f487-4542-a311-6c82fc40865d"
 					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 156.21 182.88 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3dc541bd-78fb-4125-9a2e-fdb85173ebbe")
+		(property "Reference" "TP21"
+			(at 161.29 181.6099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M3_PWM2_TP21"
+			(at 161.29 184.1499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "footprints:Keystone 5018"
+			(at 156.21 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 156.21 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 156.21 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "15f94605-ea50-46ce-ae60-9cc270a25121")
+		)
+		(instances
+			(project "Adrian"
+				(path "/daa49b3e-f487-4542-a311-6c82fc40865d"
+					(reference "TP21")
 					(unit 1)
 				)
 			)
@@ -9756,10 +10579,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "467a7226-c522-4d9c-8bcc-04defe95e780")
 		(property "Reference" "TP2"
-			(at 217.17 41.1479 0)
+			(at 215.646 40.894 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9769,8 +10591,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "3V_TP"
-			(at 217.17 43.6879 0)
+		(property "Value" "3V3_TP2"
+			(at 215.646 43.434 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9780,7 +10602,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D2.5mm"
+		(property "Footprint" "TestPoint:TestPoint_Plated_Hole_D2.0mm"
 			(at 219.71 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -9820,6 +10642,243 @@
 			(project "Adrian"
 				(path "/daa49b3e-f487-4542-a311-6c82fc40865d"
 					(reference "TP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 264.16 16.51 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "47a43ac7-0baf-4cea-bb4c-933fe953c97e")
+		(property "Reference" "TP12"
+			(at 269.24 15.2399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M1_PWM1_TP12"
+			(at 269.24 17.7799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "footprints:Keystone 5018"
+			(at 264.16 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 264.16 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 264.16 16.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "13694e96-fcc7-4620-a9b5-f33653eed60f")
+		)
+		(instances
+			(project "Adrian"
+				(path "/daa49b3e-f487-4542-a311-6c82fc40865d"
+					(reference "TP12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 264.16 41.91 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "47a9c6b7-6f1c-4be6-bd29-7b50f1b487ba")
+		(property "Reference" "TP16"
+			(at 269.24 40.6399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M2_PWM1_TP16"
+			(at 269.24 43.1799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "footprints:Keystone 5018"
+			(at 264.16 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 264.16 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 264.16 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fc4f2079-8c99-461a-b28b-7e61a385e8cb")
+		)
+		(instances
+			(project "Adrian"
+				(path "/daa49b3e-f487-4542-a311-6c82fc40865d"
+					(reference "TP16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 264.16 77.47 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4ac0503c-70de-4d49-baad-ab418caf37a1")
+		(property "Reference" "TP5"
+			(at 269.24 76.1999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BARO_SDO_TP5"
+			(at 269.24 78.7399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "footprints:Keystone 5018"
+			(at 264.16 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 264.16 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 264.16 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "eef177f7-4324-44a7-a13d-28a5de48bc4f")
+		)
+		(instances
+			(project "Adrian"
+				(path "/daa49b3e-f487-4542-a311-6c82fc40865d"
+					(reference "TP5")
 					(unit 1)
 				)
 			)
@@ -10483,6 +11542,164 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 119.38 171.45 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6ced0980-e704-419f-86e8-28dd0ce1abe3")
+		(property "Reference" "TP28"
+			(at 124.46 170.1799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "ENCODER_CS1_TP28"
+			(at 124.46 172.7199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "footprints:Keystone 5018"
+			(at 119.38 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 119.38 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "467eac73-29c3-4d36-a072-e0e953338a83")
+		)
+		(instances
+			(project "Adrian"
+				(path "/daa49b3e-f487-4542-a311-6c82fc40865d"
+					(reference "TP28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 264.16 31.75 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "72a172eb-681a-4766-9d6f-765cf8ed420d")
+		(property "Reference" "TP15"
+			(at 269.24 30.4799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M1_nFAULT_T15"
+			(at 269.24 33.0199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "footprints:Keystone 5018"
+			(at 264.16 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 264.16 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 264.16 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "eef1d2f5-aab7-45ba-bb1d-cb6a1a311cb8")
+		)
+		(instances
+			(project "Adrian"
+				(path "/daa49b3e-f487-4542-a311-6c82fc40865d"
+					(reference "TP15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V3")
 		(at 207.01 45.72 0)
 		(unit 1)
@@ -10561,6 +11778,85 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
+		(at 119.38 176.53 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "76e4597d-131d-4bde-a138-90714077fa56")
+		(property "Reference" "TP24"
+			(at 124.46 175.2599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "ENCODER_CS0_TP24"
+			(at 124.46 177.7999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "footprints:Keystone 5018"
+			(at 119.38 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 119.38 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "60093a78-d548-48b6-b136-9e1ad0489f71")
+		)
+		(instances
+			(project "Adrian"
+				(path "/daa49b3e-f487-4542-a311-6c82fc40865d"
+					(reference "TP24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
 		(at 207.01 121.92 0)
 		(unit 1)
 		(body_style 1)
@@ -10582,7 +11878,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "GND_TP"
+		(property "Value" "GND_TP1"
 			(at 209.55 119.8879 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10593,7 +11889,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D2.5mm"
+		(property "Footprint" "TestPoint:TestPoint_Plated_Hole_D2.0mm"
 			(at 212.09 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -10640,7 +11936,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x06")
-		(at 266.7 55.88 0)
+		(at 246.38 80.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10651,7 +11947,7 @@
 		(fields_autoplaced yes)
 		(uuid "81db8a20-1e1b-441c-b1f1-7abb7c1490dd")
 		(property "Reference" "J6"
-			(at 269.24 55.8799 0)
+			(at 248.92 80.0099 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10663,7 +11959,7 @@
 			)
 		)
 		(property "Value" "CN5"
-			(at 269.24 57.1499 0)
+			(at 248.92 81.2799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10674,7 +11970,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 266.7 55.88 0)
+			(at 246.38 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10685,7 +11981,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 266.7 55.88 0)
+			(at 246.38 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10696,7 +11992,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 266.7 55.88 0)
+			(at 246.38 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10728,6 +12024,85 @@
 			(project "Adrian"
 				(path "/daa49b3e-f487-4542-a311-6c82fc40865d"
 					(reference "J6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 119.38 186.69 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "83e36fbc-8a6f-4420-adb3-b0ea7ca1bfcf")
+		(property "Reference" "TP26"
+			(at 124.46 185.4199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "ENCODER_SDO_TP26"
+			(at 124.46 187.9599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "footprints:Keystone 5018"
+			(at 119.38 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 119.38 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f5caa253-20b4-4d64-9587-f224a7ec7252")
+		)
+		(instances
+			(project "Adrian"
+				(path "/daa49b3e-f487-4542-a311-6c82fc40865d"
+					(reference "TP26")
 					(unit 1)
 				)
 			)
@@ -10840,6 +12215,85 @@
 			(project "Adrian"
 				(path "/daa49b3e-f487-4542-a311-6c82fc40865d"
 					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 264.16 82.55 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8f8698e5-35c6-40a8-9d1b-b0d45562b12a")
+		(property "Reference" "TP6"
+			(at 269.24 81.2799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BARO_CS_TP6"
+			(at 269.24 83.8199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "footprints:Keystone 5018"
+			(at 264.16 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 264.16 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 264.16 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7e014d33-fef9-409b-a343-fc0eeccfe914")
+		)
+		(instances
+			(project "Adrian"
+				(path "/daa49b3e-f487-4542-a311-6c82fc40865d"
+					(reference "TP6")
 					(unit 1)
 				)
 			)
@@ -11003,7 +12457,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x08")
-		(at 266.7 77.47 0)
+		(at 246.38 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11014,7 +12468,7 @@
 		(fields_autoplaced yes)
 		(uuid "9e1f0d0c-abf0-49c5-befe-e1e5cce5348f")
 		(property "Reference" "J7"
-			(at 269.24 77.4699 0)
+			(at 248.92 101.5999 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11026,7 +12480,7 @@
 			)
 		)
 		(property "Value" "CN13"
-			(at 269.24 78.7399 0)
+			(at 248.92 102.8699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11037,7 +12491,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 266.7 77.47 0)
+			(at 246.38 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11048,7 +12502,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 266.7 77.47 0)
+			(at 246.38 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11059,7 +12513,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x08, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 266.7 77.47 0)
+			(at 246.38 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11103,8 +12557,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 218.44 148.59 0)
+		(lib_id "Connector:TestPoint")
+		(at 265.43 92.71 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11113,30 +12567,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "9ee13e2f-9618-4231-9234-b4ebf2e6bb03")
-		(property "Reference" "#PWR026"
-			(at 218.44 152.4 0)
-			(hide yes)
+		(uuid "9e36ee93-3e5f-461f-9c40-b70117302c22")
+		(property "Reference" "TP7"
+			(at 270.51 91.4399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "+3V3"
-			(at 218.44 143.51 0)
+		(property "Value" "IMU_SDI_TP7"
+			(at 270.51 93.9799 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 218.44 148.59 0)
+		(property "Footprint" "footprints:Keystone 5018"
+			(at 265.43 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11147,7 +12602,85 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 218.44 148.59 0)
+			(at 265.43 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 265.43 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "61e7bdd1-0413-4bd0-9ee7-5fb0c2452e2b")
+		)
+		(instances
+			(project "Adrian"
+				(path "/daa49b3e-f487-4542-a311-6c82fc40865d"
+					(reference "TP7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 251.46 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9ee13e2f-9618-4231-9234-b4ebf2e6bb03")
+		(property "Reference" "#PWR026"
+			(at 251.46 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 251.46 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 251.46 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 251.46 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11158,7 +12691,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 218.44 148.59 0)
+			(at 251.46 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11346,6 +12879,243 @@
 			(project "Adrian"
 				(path "/daa49b3e-f487-4542-a311-6c82fc40865d"
 					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 119.38 181.61 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a60cd9db-6350-4357-a416-ba4c3ec97849")
+		(property "Reference" "TP25"
+			(at 124.46 180.3399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "ENCODER_CSK_TP25"
+			(at 124.46 182.8799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "footprints:Keystone 5018"
+			(at 119.38 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 119.38 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b2204eee-2ad4-4708-819e-c0639d785e2a")
+		)
+		(instances
+			(project "Adrian"
+				(path "/daa49b3e-f487-4542-a311-6c82fc40865d"
+					(reference "TP25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 264.16 67.31 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a635b488-ec40-426b-b79c-cfffff1132cb")
+		(property "Reference" "TP3"
+			(at 269.24 66.0399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BARO_SCK_TP3"
+			(at 269.24 68.5799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "footprints:Keystone 5018"
+			(at 264.16 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 264.16 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 264.16 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0f5b8ec0-19d8-4fd0-978f-b27bb66604ff")
+		)
+		(instances
+			(project "Adrian"
+				(path "/daa49b3e-f487-4542-a311-6c82fc40865d"
+					(reference "TP3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 265.43 97.79 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "abc104d8-3c62-4109-a0b9-7bfb6a9d5d2f")
+		(property "Reference" "TP8"
+			(at 270.51 96.5199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "IMU_SCK_TP8"
+			(at 270.51 99.0599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "footprints:Keystone 5018"
+			(at 265.43 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 265.43 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 265.43 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d34936c9-729d-4727-a793-d8e4d6d08393")
+		)
+		(instances
+			(project "Adrian"
+				(path "/daa49b3e-f487-4542-a311-6c82fc40865d"
+					(reference "TP8")
 					(unit 1)
 				)
 			)
@@ -11592,6 +13362,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 265.43 102.87 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ba675658-f0ac-4315-9f91-ad648b4b38e3")
+		(property "Reference" "TP9"
+			(at 270.51 101.5999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "IMU_CS_TP9"
+			(at 270.51 104.1399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "footprints:Keystone 5018"
+			(at 265.43 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 265.43 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 265.43 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4ee5c94d-acf7-4231-8712-a5897ef0e2c1")
+		)
+		(instances
+			(project "Adrian"
+				(path "/daa49b3e-f487-4542-a311-6c82fc40865d"
+					(reference "TP9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 207.01 35.56 0)
 		(unit 1)
@@ -11663,6 +13512,163 @@
 			(project "Adrian"
 				(path "/daa49b3e-f487-4542-a311-6c82fc40865d"
 					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 264.16 57.15 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bc830e3a-0492-4aef-b50a-c04e9aa24440")
+		(property "Reference" "TP19"
+			(at 269.24 55.8799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M2_nFAULT_T19"
+			(at 269.24 58.4199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "footprints:Keystone 5018"
+			(at 264.16 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 264.16 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 264.16 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1726105b-b884-4c40-896b-9bc77920ea4e")
+		)
+		(instances
+			(project "Adrian"
+				(path "/daa49b3e-f487-4542-a311-6c82fc40865d"
+					(reference "TP19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 173.99 92.71 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c0bd9dae-e06d-47dd-bf9b-3e0e1c766733")
+		(property "Reference" "TP31"
+			(at 175.006 87.884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND_TP31"
+			(at 175.006 90.424 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Plated_Hole_D2.0mm"
+			(at 179.07 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 179.07 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 173.99 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f12da82c-3e25-4270-9173-638446a2b8a8")
+		)
+		(instances
+			(project "Adrian"
+				(path "/daa49b3e-f487-4542-a311-6c82fc40865d"
+					(reference "TP31")
 					(unit 1)
 				)
 			)
@@ -11826,7 +13832,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x06")
-		(at 266.7 36.83 0)
+		(at 246.38 60.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11836,7 +13842,7 @@
 		(dnp no)
 		(uuid "c95d0a83-87ea-4d3e-bd44-efacdfa19ba4")
 		(property "Reference" "J3"
-			(at 269.24 36.8299 0)
+			(at 248.92 60.9599 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11848,7 +13854,7 @@
 			)
 		)
 		(property "Value" "CN4"
-			(at 269.24 36.83 0)
+			(at 248.92 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11859,7 +13865,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 266.7 36.83 0)
+			(at 246.38 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11870,7 +13876,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 266.7 36.83 0)
+			(at 246.38 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11881,7 +13887,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 266.7 36.83 0)
+			(at 246.38 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11919,8 +13925,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
-		(at 227.33 148.59 0)
+		(lib_id "Connector:TestPoint")
+		(at 264.16 72.39 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11929,29 +13935,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "cf1ffe72-6575-4473-892d-a459eb938847")
-		(property "Reference" "D1"
-			(at 225.7425 142.24 0)
+		(uuid "cea37ffe-9d9b-4218-aa88-47881f38c4c7")
+		(property "Reference" "TP4"
+			(at 269.24 71.1199 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "LED_PWR"
-			(at 225.7425 144.78 0)
+		(property "Value" "BARO_SDI_TP4"
+			(at 269.24 73.6599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
-			(at 227.33 148.59 0)
+		(property "Footprint" "footprints:Keystone 5018"
+			(at 264.16 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11962,7 +13970,84 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 227.33 148.59 0)
+			(at 264.16 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 264.16 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "70d15d5d-1bd2-44c0-99ce-07b994f00390")
+		)
+		(instances
+			(project "Adrian"
+				(path "/daa49b3e-f487-4542-a311-6c82fc40865d"
+					(reference "TP4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 260.35 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cf1ffe72-6575-4473-892d-a459eb938847")
+		(property "Reference" "D1"
+			(at 258.7625 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED_PWR"
+			(at 258.7625 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
+			(at 260.35 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 260.35 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11973,7 +14058,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 227.33 148.59 0)
+			(at 260.35 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11984,7 +14069,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 227.33 148.59 0)
+			(at 260.35 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12004,6 +14089,85 @@
 			(project "Adrian"
 				(path "/daa49b3e-f487-4542-a311-6c82fc40865d"
 					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 264.16 21.59 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d14cda15-4913-4e63-a60a-aa7fa036191d")
+		(property "Reference" "TP13"
+			(at 269.24 20.3199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M1_PWM2_TP13"
+			(at 269.24 22.8599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "footprints:Keystone 5018"
+			(at 264.16 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 264.16 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 264.16 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9f24d6f3-c2a8-48b4-84be-0e26992bf1d1")
+		)
+		(instances
+			(project "Adrian"
+				(path "/daa49b3e-f487-4542-a311-6c82fc40865d"
+					(reference "TP13")
 					(unit 1)
 				)
 			)
@@ -12088,6 +14252,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 264.16 52.07 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d598a9a4-1df1-4980-8bdc-677d96c059dd")
+		(property "Reference" "TP18"
+			(at 269.24 50.7999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M3_PWM3_TP18"
+			(at 269.24 53.3399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "footprints:Keystone 5018"
+			(at 264.16 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 264.16 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 264.16 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "eb911ac7-dadd-47ef-853e-04a31cca0d3f")
+		)
+		(instances
+			(project "Adrian"
+				(path "/daa49b3e-f487-4542-a311-6c82fc40865d"
+					(reference "TP18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 120.65 29.21 0)
 		(unit 1)
@@ -12160,6 +14403,242 @@
 			(project "Adrian"
 				(path "/daa49b3e-f487-4542-a311-6c82fc40865d"
 					(reference "#PWR011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 179.07 44.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d8c1d745-bbff-4ec0-9d44-3d4d684e70a2")
+		(property "Reference" "TP30"
+			(at 180.086 39.624 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND_TP30"
+			(at 180.086 42.164 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Plated_Hole_D2.0mm"
+			(at 184.15 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 184.15 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 179.07 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b04a9d49-7a9d-4cce-94ec-4a70b4f3d5ed")
+		)
+		(instances
+			(project "Adrian"
+				(path "/daa49b3e-f487-4542-a311-6c82fc40865d"
+					(reference "TP30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 264.16 46.99 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e3081c5b-6037-4ad3-be4a-1a28339a5714")
+		(property "Reference" "TP17"
+			(at 269.24 45.7199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M2_PWM2_TP17"
+			(at 269.24 48.2599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "footprints:Keystone 5018"
+			(at 264.16 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 264.16 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 264.16 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0aca266c-e9cd-459e-8a2a-80525456bd3d")
+		)
+		(instances
+			(project "Adrian"
+				(path "/daa49b3e-f487-4542-a311-6c82fc40865d"
+					(reference "TP17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 265.43 107.95 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e3d83f2f-dc62-49cd-9628-bd8cc55f5c82")
+		(property "Reference" "TP10"
+			(at 270.51 106.6799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "IMU_SDO_TP10"
+			(at 270.51 109.2199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "footprints:Keystone 5018"
+			(at 265.43 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 265.43 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 265.43 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5d7746bd-7775-4e62-8ed8-9e4baf53c9a9")
+		)
+		(instances
+			(project "Adrian"
+				(path "/daa49b3e-f487-4542-a311-6c82fc40865d"
+					(reference "TP10")
 					(unit 1)
 				)
 			)
@@ -12294,7 +14773,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 238.76 148.59 90)
+		(at 271.78 157.48 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12305,7 +14784,7 @@
 		(fields_autoplaced yes)
 		(uuid "f0195bf8-3351-4eaa-910f-1edc09cc54da")
 		(property "Reference" "R2"
-			(at 238.76 142.24 90)
+			(at 271.78 151.13 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12315,7 +14794,7 @@
 			)
 		)
 		(property "Value" "220 ohm"
-			(at 238.76 144.78 90)
+			(at 271.78 153.67 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12325,7 +14804,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 239.014 147.574 90)
+			(at 272.034 156.464 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12336,7 +14815,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 238.76 148.59 0)
+			(at 271.78 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12347,7 +14826,7 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
-			(at 238.76 148.59 0)
+			(at 271.78 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12367,6 +14846,164 @@
 			(project "Adrian"
 				(path "/daa49b3e-f487-4542-a311-6c82fc40865d"
 					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 264.16 26.67 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f15b771e-7d5f-47c3-a1d1-8a0a4b60ad82")
+		(property "Reference" "TP14"
+			(at 269.24 25.3999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M1_PWM3_TP14"
+			(at 269.24 27.9399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "footprints:Keystone 5018"
+			(at 264.16 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 264.16 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 264.16 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1817bf6f-b150-479f-8882-79c0b5a429fb")
+		)
+		(instances
+			(project "Adrian"
+				(path "/daa49b3e-f487-4542-a311-6c82fc40865d"
+					(reference "TP14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 156.21 177.8 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f331b68f-8078-4e35-b7ef-e3842ab1748b")
+		(property "Reference" "TP20"
+			(at 161.29 176.5299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M3_PWM1_TP20"
+			(at 161.29 179.0699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "footprints:Keystone 5018"
+			(at 156.21 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 156.21 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 156.21 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8c9b3e4d-6ae8-450d-a040-24b65588513e")
+		)
+		(instances
+			(project "Adrian"
+				(path "/daa49b3e-f487-4542-a311-6c82fc40865d"
+					(reference "TP20")
 					(unit 1)
 				)
 			)
@@ -12881,7 +15518,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x10")
-		(at 266.7 104.14 0)
+		(at 246.38 128.27 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12892,7 +15529,7 @@
 		(fields_autoplaced yes)
 		(uuid "fa0f7165-479a-40e6-9b10-87e0771ae81f")
 		(property "Reference" "J8"
-			(at 269.24 104.1399 0)
+			(at 248.92 128.2699 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12904,7 +15541,7 @@
 			)
 		)
 		(property "Value" "CN14"
-			(at 269.24 105.4099 0)
+			(at 248.92 129.5399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12915,7 +15552,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 266.7 104.14 0)
+			(at 246.38 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12926,7 +15563,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 266.7 104.14 0)
+			(at 246.38 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12937,7 +15574,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x10, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 266.7 104.14 0)
+			(at 246.38 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
