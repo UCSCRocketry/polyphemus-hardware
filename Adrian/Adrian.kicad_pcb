@@ -1624,6 +1624,303 @@
 		)
 		(embedded_fonts no)
 	)
+	(footprint "Battery:BatteryClip_Keystone_54_D16-19mm"
+		(layer "F.Cu")
+		(uuid "8666ec46-b7d2-4280-a34c-191573f7f0d4")
+		(at 99.13 46.5)
+		(descr "Battery clip for batteries with a diameter between 16-19 mm: https://www.keyelco.com/product.cfm/product_id/826")
+		(tags "battery clip 18650 18350 17350 CR123A 2/3A")
+		(property "Reference" "REF**"
+			(at 4 -7 0)
+			(layer "F.SilkS")
+			(uuid "ca1f5692-1234-499c-9fdb-bb49c7b34e4c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "BatteryClip_Keystone_54_D16-19mm"
+			(at 4 7 0)
+			(layer "F.Fab")
+			(uuid "2c1cb4f0-9d36-4d15-a712-6be5199cc243")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dc1f95b8-c59c-4273-a2e1-57ab7fae34d1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cd609d2a-7234-422a-a5c5-7e8757373707")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -3.78 -4.6)
+			(end -3.78 4.6)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "65b401aa-9e3b-47c8-b4fd-33a8b27f3d6b")
+		)
+		(fp_line
+			(start -3.78 4.6)
+			(end -0.28 4.6)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "f340c8d1-90bd-41d7-949e-c2adacee7b34")
+		)
+		(fp_line
+			(start -0.28 -5.7)
+			(end -0.28 -4.6)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "ffc3bebf-6eb7-42b8-a09c-8abc836c75a5")
+		)
+		(fp_line
+			(start -0.28 -4.6)
+			(end -3.78 -4.6)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "aa7cfa7e-e892-4217-a1e1-45752da60b8d")
+		)
+		(fp_line
+			(start -0.28 4.6)
+			(end -0.28 5.7)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "42c53134-65af-42a1-952c-8e2bf94c1258")
+		)
+		(fp_line
+			(start -0.28 5.7)
+			(end 9.6 5.7)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "f050c906-c057-4412-b032-112b72df995c")
+		)
+		(fp_line
+			(start 9.6 -5.7)
+			(end -0.28 -5.7)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "297ff6cf-5dca-4e34-ae45-7ab5b2b2156c")
+		)
+		(fp_line
+			(start 9.6 5.7)
+			(end 9.6 -5.7)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "87813894-9efd-4fc1-a694-60fd83478bb2")
+		)
+		(fp_arc
+			(start -3.78 -1.8)
+			(mid -1.98 0)
+			(end -3.78 1.8)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "ac8481ce-1208-4d92-b42e-4eb805822483")
+		)
+		(fp_rect
+			(start 9.92 10)
+			(end -4.18 -10)
+			(stroke
+				(width 0.05)
+				(type default)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "16db8429-1c20-4c1f-add6-9fb04a00aeed")
+		)
+		(fp_line
+			(start -3.6068 -4.445)
+			(end -0.127 -4.445)
+			(stroke
+				(width 0.1)
+				(type default)
+			)
+			(layer "F.Fab")
+			(uuid "33cdf9d6-ab27-403a-823d-0645cae600da")
+		)
+		(fp_line
+			(start -3.6068 4.445)
+			(end -3.6068 -4.445)
+			(stroke
+				(width 0.1)
+				(type default)
+			)
+			(layer "F.Fab")
+			(uuid "7a4807a4-b8cc-4b99-9ee3-1db1c4ef6f6d")
+		)
+		(fp_line
+			(start -3.6068 4.445)
+			(end -0.127 4.445)
+			(stroke
+				(width 0.1)
+				(type default)
+			)
+			(layer "F.Fab")
+			(uuid "3237d82f-6fcd-4e5f-b5d2-81780beffaca")
+		)
+		(fp_line
+			(start -0.127 -5.5626)
+			(end -0.127 -4.445)
+			(stroke
+				(width 0.1)
+				(type default)
+			)
+			(layer "F.Fab")
+			(uuid "3af8b002-ee52-4d76-83d7-d2746e5946ca")
+		)
+		(fp_line
+			(start -0.127 -5.5626)
+			(end 9.398 -5.5626)
+			(stroke
+				(width 0.1)
+				(type default)
+			)
+			(layer "F.Fab")
+			(uuid "35a1ce6e-f650-458e-a144-f25c75ed3e56")
+		)
+		(fp_line
+			(start -0.127 5.5626)
+			(end -0.127 4.445)
+			(stroke
+				(width 0.1)
+				(type default)
+			)
+			(layer "F.Fab")
+			(uuid "cc8a5071-b1ab-4ead-b9f4-49ff48ae133e")
+		)
+		(fp_line
+			(start -0.127 5.5626)
+			(end 9.398 5.5626)
+			(stroke
+				(width 0.1)
+				(type default)
+			)
+			(layer "F.Fab")
+			(uuid "0399e52d-bad0-4c4a-9f9c-6f8f7c77ef08")
+		)
+		(fp_line
+			(start 9.398 5.5626)
+			(end 9.398 -5.5626)
+			(stroke
+				(width 0.1)
+				(type default)
+			)
+			(layer "F.Fab")
+			(uuid "9bbe7b42-2eb2-4bb0-82ce-c2dfbe94e003")
+		)
+		(fp_arc
+			(start -3.6068 -1.5748)
+			(mid -2.032 0)
+			(end -3.6068 1.5748)
+			(stroke
+				(width 0.1)
+				(type default)
+			)
+			(layer "F.Fab")
+			(uuid "d47c7701-e1be-450b-b648-ff4444aea2e3")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 3 0 0)
+			(layer "F.Fab")
+			(uuid "876784b7-00b5-4925-a5aa-b1c1bd37e0c8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" thru_hole circle
+			(at 0 0 180)
+			(size 2.5908 2.5908)
+			(drill 1.8288)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(uuid "163189f1-3c79-422e-aae6-00b18c91cc12")
+		)
+		(pad "1" thru_hole circle
+			(at 7.62 -2.54 180)
+			(size 2.5908 2.5908)
+			(drill 1.8288)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(uuid "dd329dc0-ac5a-44a1-bf03-81d88c419885")
+		)
+		(pad "1" thru_hole circle
+			(at 7.62 2.54 180)
+			(size 2.5908 2.5908)
+			(drill 1.8288)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(uuid "1d64e313-d6cc-4dfb-82c3-4c0f715e9554")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Battery.3dshapes/BatteryClip_Keystone_54_D16-19mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
 	(footprint "Connector_JST:JST_GH_BM06B-GHS-TBT_1x06-1MP_P1.25mm_Vertical"
 		(layer "F.Cu")
 		(uuid "8897b340-1450-4bdd-8b27-cd01d4d95b37")
